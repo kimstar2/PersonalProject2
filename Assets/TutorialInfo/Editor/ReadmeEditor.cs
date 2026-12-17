@@ -1,10 +1,7 @@
-﻿using UnityEngine;
-using UnityEditor;
-using System.IO;
+﻿using System.IO;
 using Unity.Scripting.LifecycleManagement;
-using UnityEditor.SceneManagement;
-using UnityEditorInternal;
-using UnityEngine.SceneManagement;
+using UnityEditor;
+using UnityEngine;
 using UnityEngine.UIElements;
 
 [CustomEditor(typeof(Readme))]

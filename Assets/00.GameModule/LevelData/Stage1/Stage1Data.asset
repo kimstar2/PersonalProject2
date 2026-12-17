@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb60544e2f879ef4aa9f4514bfb52d4c, type: 3}
+  m_Name: Stage1Data
+  m_EditorClassIdentifier: Assembly-CSharp::Assets._01.Scripts.Level.LevelDataSO
+  <LevelDatas>k__BackingField:
+  - levelTile: {fileID: 1916632215547284392, guid: 1c7f6618ad54c754e8101720a5a01e5a, type: 3}
+    playerSpawnPos: {x: 0, y: 0}
